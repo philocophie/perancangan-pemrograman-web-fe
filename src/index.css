@@ -1,0 +1,17 @@
+* { box-sizing: border-box; }
+body { font-family: system-ui, sans-serif; background: #f3f4f6; margin: 0; color: #111827; }
+main { max-width: 560px; margin: 0 auto; padding: 24px 16px; }
+header { display: flex; justify-content: space-between; align-items: center; }
+.card { background: #fff; border-radius: 8px; padding: 16px; margin-bottom: 16px; display: flex; flex-direction: column; gap: 12px; box-shadow: 0 1px 3px rgba(0,0,0,.1); }
+label { display: flex; flex-direction: column; gap: 4px; font-size: 14px; }
+input, textarea, select { padding: 8px; border: 1px solid #d1d5db; border-radius: 6px; font: inherit; }
+button { padding: 8px 12px; border: 0; border-radius: 6px; background: #2563eb; color: #fff; cursor: pointer; font: inherit; }
+button.link { background: none; color: #2563eb; }
+.error { color: #b91c1c; margin: 0; }
+.info { color: #047857; margin: 0; }
+ul { list-style: none; padding: 0; margin: 0; display: flex; flex-direction: column; gap: 12px; }
+li p { margin: 4px 0 0; font-size: 14px; color: #4b5563; }
+.badge { margin-left: 8px; padding: 2px 8px; border-radius: 999px; font-size: 12px; color: #fff; }
+.badge.low { background: #059669; }
+.badge.medium { background: #d97706; }
+.badge.high { background: #dc2626; }
